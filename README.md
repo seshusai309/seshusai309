@@ -93,25 +93,6 @@
   <img src="./assets/sesh-particle-divider.gif" width="100%" alt="Animated particle divider" />
 </p>
 
-### &nbsp; ◌ &nbsp; GITHUB / LIVE TELEMETRY
-
-<p align="center">
-  <a href="https://github.com/seshusai309">
-    <img height="158" src="https://github-readme-stats.vercel.app/api?username=seshusai309&show_icons=true&hide_border=true&bg_color=070B14&title_color=9B8CFF&text_color=C9D1D9&icon_color=55CFE8&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-  </a>
-  <a href="https://github.com/seshusai309">
-    <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seshusai309&layout=compact&hide_border=true&bg_color=070B14&title_color=9B8CFF&text_color=C9D1D9&langs_count=6" alt="Most used languages" />
-  </a>
-</p>
-
-<p align="center">
-  <img width="78%" src="https://streak-stats.demolab.com?user=seshusai309&theme=dark&hide_border=true&background=070B14&ring=9B8CFF&fire=55CFE8&currStreakLabel=9B8CFF" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img src="./assets/sesh-particle-divider.gif" width="100%" alt="Animated particle divider" />
-</p>
-
 ### &nbsp; ↗ &nbsp; FIND ME
 
 <p align="center">
