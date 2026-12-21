@@ -1,107 +1,20 @@
-<p align="center">
-  <img src="./assets/sesh-particle-hero.gif" width="100%" alt="Sesh — falling particle engineering banner" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <img src="./assets/hero-light.svg" width="100%" alt="Sai Sesha Reddy — Full-stack engineer building backend systems, AI integrations and products that scale" />
+</picture>
 
-<p align="center">
-  <a href="https://github.com/seshusai309"><img src="https://komarev.com/ghpvc/?username=seshusai309&style=flat-square&color=7774ff&label=VISITORS" alt="Profile views" /></a>
-  <img src="https://img.shields.io/github/followers/seshusai309?style=flat-square&color=55cfe8&label=FOLLOWERS" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/seshusai309?style=flat-square&color=9b8cff&label=STARS" alt="GitHub stars" />
-  <a href="https://www.linkedin.com/in/sai-sesha-reddy-124152229/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</p>
+<br />
 
-<p align="center">
-  <sub><b>THE INTERESTING PART ISN'T THE CODE. IT'S WHAT THE CODE MAKES POSSIBLE.</b></sub>
-</p>
+I design and build software end to end, from the database schema to the last pixel. Most of my work lives in backend systems and AI integrations: the quiet parts that make a product fast, reliable, and worth using.
 
-<p align="center">
-  <img src="./assets/sesh-particle-divider.gif" width="100%" alt="Animated particle divider" />
-</p>
+<br />
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <b>◉ &nbsp; THE BUILDER</b><br/>
-      <sub>FULL STACK DEVELOPER · PROBLEM SOLVER · DIGITAL CRAFTSMAN</sub><br/><br/>
-      I build practical digital products, engineer backend systems, and connect ideas to technology. I care about clean architecture, thoughtful interfaces, performance, and software that solves a real problem.
-    </td>
-    <td width="42%" valign="top">
-      <b>⌁ &nbsp; CURRENT SIGNAL</b><br/><br/>
-      <sub>BUILDING</sub><br/>
-      Scalable apps · Backend systems · AI integrations<br/><br/>
-      <sub>EXPLORING</sub><br/>
-      DSA in C++ · System Design · RAG · AWS · DevOps<br/><br/>
-      <sub>CORE STACK</sub><br/>
-      JavaScript · TypeScript · Node.js · React · Python
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+  <img src="./assets/about-light.svg" width="100%" alt="const sesh = { role: Full-stack engineer, building: backend systems, AI integrations, scalable apps; learning: system design, DSA in C++, AWS and DevOps; stack: TypeScript, Node.js, React, Next.js, Python, PostgreSQL, MongoDB, Redis, Docker, AWS }" />
+</picture>
 
-<p align="center">
-  <img src="./assets/sesh-particle-divider.gif" width="100%" alt="Animated particle divider" />
-</p>
+<br />
+<br />
 
-### &nbsp; ⌘ &nbsp; THE TOOLKIT
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><b>LANGUAGES</b></sub><br/>
-      <img src="https://skillicons.dev/icons?i=js,ts,cpp,python&theme=dark" height="34" alt="JavaScript, TypeScript, C++, Python" />
-    </td>
-    <td width="50%" valign="top">
-      <sub><b>FRONTEND</b></sub><br/>
-      <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,redux&theme=dark" height="34" alt="React, Next.js, HTML, CSS, Tailwind, Redux" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <sub><b>BACKEND</b></sub><br/>
-      <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" height="34" alt="Node.js and Express" />
-    </td>
-    <td valign="top">
-      <sub><b>DATABASES & CACHE</b></sub><br/>
-      <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis&theme=dark" height="34" alt="MongoDB, PostgreSQL, MySQL, Redis" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <sub><b>CLOUD & DELIVERY</b></sub><br/>
-      <img src="https://skillicons.dev/icons?i=aws,docker,git,githubactions,vercel,netlify&theme=dark" height="34" alt="AWS, Docker, Git, GitHub Actions, Vercel, Netlify" />
-    </td>
-    <td valign="top">
-      <sub><b>DESIGN & WORKFLOW</b></sub><br/>
-      <img src="https://skillicons.dev/icons?i=figma,postman,vscode,canva&theme=dark" height="34" alt="Figma, Postman, VS Code, Canva" />
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <sub><b>AI & INTEGRATIONS</b></sub><br/>
-  <img src="https://img.shields.io/badge/OPENAI-111827?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-111827?style=flat-square&logo=n8n&logoColor=EA4B71" />
-  <img src="https://img.shields.io/badge/RAG-111827?style=flat-square&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/CHATBOTS-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/OCR-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/VOICE_AI-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/IMAGE_GEN-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/RAZORPAY-111827?style=flat-square&logo=razorpay&logoColor=white" />
-  <img src="https://img.shields.io/badge/FOURSQUARE_API-111827?style=flat-square&logo=foursquare&logoColor=white" />
-  <img src="https://img.shields.io/badge/COOLIFY-111827?style=flat-square" />
-</p>
-
-<p align="center">
-  <img src="./assets/sesh-particle-divider.gif" width="100%" alt="Animated particle divider" />
-</p>
-
-### &nbsp; ↗ &nbsp; FIND ME
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sai-sesha-reddy-124152229/"><img src="https://img.shields.io/badge/LINKEDIN-SAI_SESHA_REDDY-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
-  &nbsp;
-  <a href="https://github.com/seshusai309"><img src="https://img.shields.io/badge/GITHUB-@SESHUSAI309-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-</p>
-
-<p align="center">
-  <sub>CURIOUS BY DEFAULT · INTENTIONAL BY DESIGN · ALWAYS BUILDING</sub><br/>
-  <b>— S E S H</b>
-</p>
+[LinkedIn](https://www.linkedin.com/in/sai-sesha-reddy-124152229/) &nbsp;·&nbsp; [GitHub](https://github.com/seshusai309)
