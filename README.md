@@ -1,41 +1,126 @@
-# 🌟 Hi there! I'm Sesh
+<p align="center">
+  <img src="./assets/sesh-particle-hero.gif" width="100%" alt="Sesh — falling particle engineering banner" />
+</p>
 
-`Full Stack Developer | Problem Solver | Digital Craftsman`
+<p align="center">
+  <a href="https://github.com/seshusai309"><img src="https://komarev.com/ghpvc/?username=seshusai309&style=flat-square&color=7774ff&label=VISITORS" alt="Profile views" /></a>
+  <img src="https://img.shields.io/github/followers/seshusai309?style=flat-square&color=55cfe8&label=FOLLOWERS" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/seshusai309?style=flat-square&color=9b8cff&label=STARS" alt="GitHub stars" />
+  <a href="https://www.linkedin.com/in/sai-sesha-reddy-124152229/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=seshusai309&style=flat-square)
+<p align="center">
+  <sub><b>THE INTERESTING PART ISN'T THE CODE. IT'S WHAT THE CODE MAKES POSSIBLE.</b></sub>
+</p>
 
-Building scalable applications with clean code and pixel-perfect design. Turning complex problems into elegant solutions, one project at a time.
+<p align="center">
+  <img src="./assets/sesh-particle-divider.gif" width="100%" alt="Animated particle divider" />
+</p>
 
-**🔭 Focus:** Scalable apps & system design | **🌱 Learning:** DSA (C++), AWS, DevOps | **💬 Ask me:** JS, Python, React, Node.js | **💪 Routine:** Gym 5:30 AM → DSA → Code
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <b>◉ &nbsp; THE BUILDER</b><br/>
+      <sub>FULL STACK DEVELOPER · PROBLEM SOLVER · DIGITAL CRAFTSMAN</sub><br/><br/>
+      I build practical digital products, engineer backend systems, and connect ideas to technology. I care about clean architecture, thoughtful interfaces, performance, and software that solves a real problem.
+    </td>
+    <td width="42%" valign="top">
+      <b>⌁ &nbsp; CURRENT SIGNAL</b><br/><br/>
+      <sub>BUILDING</sub><br/>
+      Scalable apps · Backend systems · AI integrations<br/><br/>
+      <sub>EXPLORING</sub><br/>
+      DSA in C++ · System Design · RAG · AWS · DevOps<br/><br/>
+      <sub>CORE STACK</sub><br/>
+      JavaScript · TypeScript · Node.js · React · Python
+    </td>
+  </tr>
+</table>
 
-## 🎯 Mission
-**Lead. Build. Disrupt.** Transforming vision into impact through code, leadership, and design.
+<p align="center">
+  <img src="./assets/sesh-particle-divider.gif" width="100%" alt="Animated particle divider" />
+</p>
 
-## 💻 Tech Stack
+### &nbsp; ⌘ &nbsp; THE TOOLKIT
 
-**Languages**
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>LANGUAGES</b></sub><br/>
+      <img src="https://skillicons.dev/icons?i=js,ts,cpp,python&theme=dark" height="34" alt="JavaScript, TypeScript, C++, Python" />
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>FRONTEND</b></sub><br/>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,redux&theme=dark" height="34" alt="React, Next.js, HTML, CSS, Tailwind, Redux" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <sub><b>BACKEND</b></sub><br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" height="34" alt="Node.js and Express" />
+    </td>
+    <td valign="top">
+      <sub><b>DATABASES & CACHE</b></sub><br/>
+      <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis&theme=dark" height="34" alt="MongoDB, PostgreSQL, MySQL, Redis" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <sub><b>CLOUD & DELIVERY</b></sub><br/>
+      <img src="https://skillicons.dev/icons?i=aws,docker,git,githubactions,vercel,netlify&theme=dark" height="34" alt="AWS, Docker, Git, GitHub Actions, Vercel, Netlify" />
+    </td>
+    <td valign="top">
+      <sub><b>DESIGN & WORKFLOW</b></sub><br/>
+      <img src="https://skillicons.dev/icons?i=figma,postman,vscode,canva&theme=dark" height="34" alt="Figma, Postman, VS Code, Canva" />
+    </td>
+  </tr>
+</table>
 
-**Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
+<p align="center">
+  <sub><b>AI & INTEGRATIONS</b></sub><br/>
+  <img src="https://img.shields.io/badge/OPENAI-111827?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-111827?style=flat-square&logo=n8n&logoColor=EA4B71" />
+  <img src="https://img.shields.io/badge/RAG-111827?style=flat-square&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/CHATBOTS-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/OCR-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/VOICE_AI-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/IMAGE_GEN-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/RAZORPAY-111827?style=flat-square&logo=razorpay&logoColor=white" />
+  <img src="https://img.shields.io/badge/FOURSQUARE_API-111827?style=flat-square&logo=foursquare&logoColor=white" />
+  <img src="https://img.shields.io/badge/COOLIFY-111827?style=flat-square" />
+</p>
 
-**Backend**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+<p align="center">
+  <img src="./assets/sesh-particle-divider.gif" width="100%" alt="Animated particle divider" />
+</p>
 
-**Databases**
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+### &nbsp; ◌ &nbsp; GITHUB / LIVE TELEMETRY
 
-**Cloud & DevOps**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white) ![Coolify](https://img.shields.io/badge/Coolify-6B21A8?style=for-the-badge&logo=coolify&logoColor=white)
+<p align="center">
+  <a href="https://github.com/seshusai309">
+    <img height="158" src="https://github-readme-stats.vercel.app/api?username=seshusai309&show_icons=true&hide_border=true&bg_color=070B14&title_color=9B8CFF&text_color=C9D1D9&icon_color=55CFE8&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+  </a>
+  <a href="https://github.com/seshusai309">
+    <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seshusai309&layout=compact&hide_border=true&bg_color=070B14&title_color=9B8CFF&text_color=C9D1D9&langs_count=6" alt="Most used languages" />
+  </a>
+</p>
 
-**AI & Integrations**
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) Voice-over, OCR, Chatbots, Image Generation, Razorpay Payment Gateway, Foursquare API
+<p align="center">
+  <img width="78%" src="https://streak-stats.demolab.com?user=seshusai309&theme=dark&hide_border=true&background=070B14&ring=9B8CFF&fire=55CFE8&currStreakLabel=9B8CFF" alt="GitHub contribution streak" />
+</p>
 
-**Design & UI/UX**
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white) Black & White themes, gradients, consistent typography
+<p align="center">
+  <img src="./assets/sesh-particle-divider.gif" width="100%" alt="Animated particle divider" />
+</p>
 
-**Other Tools**
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+### &nbsp; ↗ &nbsp; FIND ME
 
-## 🌐 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sai-sesha-reddy-124152229/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/sai-sesha-reddy-124152229/"><img src="https://img.shields.io/badge/LINKEDIN-SAI_SESHA_REDDY-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+  &nbsp;
+  <a href="https://github.com/seshusai309"><img src="https://img.shields.io/badge/GITHUB-@SESHUSAI309-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+</p>
+
+<p align="center">
+  <sub>CURIOUS BY DEFAULT · INTENTIONAL BY DESIGN · ALWAYS BUILDING</sub><br/>
+  <b>— S E S H</b>
+</p>
