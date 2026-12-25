@@ -1,20 +1,5 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <img src="./assets/hero-light.svg" width="100%" alt="Sai Sesha Reddy — Full-stack engineer building backend systems, AI integrations and products that scale" />
-</picture>
+<p><a href="https://www.linkedin.com/in/sai-sesha-reddy-124152229/"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/hero/event-horizon-mobile-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero/event-horizon-still.webp"><source media="(max-width: 640px)" type="image/avif" srcset="./assets/hero/event-horizon-mobile.avif"><source media="(max-width: 640px)" srcset="./assets/hero/event-horizon-mobile.webp"><source type="image/avif" srcset="./assets/hero/event-horizon.avif"><img align="top" width="100%" src="./assets/hero/event-horizon.webp" alt="SAI.EXE, Sai Sesha Reddy. Beyond the code. A black hole whose accretion disk is made of the source code that draws this page."></picture></a></p>
 
-<br />
+I'm an AI engineer: I build with models rather than train them. RAG, agents and MCP on top, a backend that holds underneath, and simple questions before any code. I'm on [LinkedIn](https://www.linkedin.com/in/sai-sesha-reddy-124152229/).
 
-I design and build software end to end, from the database schema to the last pixel. Most of my work lives in backend systems and AI integrations: the quiet parts that make a product fast, reliable, and worth using.
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
-  <img src="./assets/about-light.svg" width="100%" alt="const sesh = { role: Full-stack engineer, building: backend systems, AI integrations, scalable apps; learning: system design, DSA in C++, AWS and DevOps; stack: TypeScript, Node.js, React, Next.js, Python, PostgreSQL, MongoDB, Redis, Docker, AWS }" />
-</picture>
-
-<br />
-<br />
-
-[LinkedIn](https://www.linkedin.com/in/sai-sesha-reddy-124152229/) &nbsp;·&nbsp; [GitHub](https://github.com/seshusai309)
+<p><a href="https://www.linkedin.com/in/sai-sesha-reddy-124152229/"><picture><source media="(max-width: 640px)" srcset="./assets/panels/ai-mobile.svg"><img align="top" width="100%" src="./assets/panels/ai.svg" alt="Billions of tokens a week. Context: RAG, embeddings, vector search. Model: LLMs, prompting, token budgets. Action: MCP, tool calling, agents. Trust: evals, guardrails, caching. Underneath: Python, TypeScript, Node.js, React, Next.js, PostgreSQL, MongoDB, Redis, Docker and AWS."></picture></a><a href="https://www.linkedin.com/in/sai-sesha-reddy-124152229/"><picture><source media="(max-width: 640px)" srcset="./assets/panels/questions-mobile.svg"><img align="top" width="100%" src="./assets/panels/questions.svg" alt="What breaks first? What if a million people show up? Where should the data live? What if the server dies? Why is it slow? What goes in the context? Does this need AI?"></picture></a><a href="https://github.com/seshusai309"><picture><source media="(max-width: 640px)" srcset="./assets/panels/contributions-mobile.svg"><img align="top" width="100%" src="./assets/panels/contributions.svg" alt="The last year of GitHub contributions, drawn as an accretion disk"></picture></a><a href="https://www.linkedin.com/in/sai-sesha-reddy-124152229/"><picture><source media="(max-width: 640px)" srcset="./assets/panels/closing-mobile.svg"><img align="top" width="100%" src="./assets/panels/closing.svg" alt="Engineer the impossible. Build beyond limits."></picture></a></p>
